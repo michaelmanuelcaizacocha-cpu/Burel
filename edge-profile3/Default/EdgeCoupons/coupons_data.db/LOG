@@ -1,0 +1,6 @@
+2026/06/01-00:37:38.794 7c Reusing MANIFEST C:\Burel\edge-profile3\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/06/01-00:37:38.808 7c Recovering log #3
+2026/06/01-00:37:38.810 7c Reusing old log C:\Burel\edge-profile3\Default\EdgeCoupons/coupons_data.db/000003.log 
+2026/06/01-00:37:39.506 5b80 Level-0 table #5: started
+2026/06/01-00:37:39.519 5b80 Level-0 table #5: 682643 bytes OK
+2026/06/01-00:37:39.522 5b80 Delete type=0 #3

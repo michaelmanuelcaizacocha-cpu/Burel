@@ -1,0 +1,5 @@
+2026/06/01-01:01:42.702 1eb0 Creating DB C:\Burel\edge-profile5\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/06/01-01:01:42.769 1eb0 Reusing MANIFEST C:\Burel\edge-profile5\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/06/01-01:01:43.897 31b4 Level-0 table #5: started
+2026/06/01-01:01:43.908 31b4 Level-0 table #5: 682643 bytes OK
+2026/06/01-01:01:43.911 31b4 Delete type=0 #3

@@ -1,0 +1,15 @@
+[2026-06-01T00:01:35.479Z] [INFO] ========================================================================================================================
+[2026-06-01T00:01:35.479Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 148.0.3967.96
+SDK: 2.1.367.0
+OS: windows 10.0.19045.6456
+DeviceType: Desktop
+Manufacturer: LENOVO
+Model: 20H5006TPG
+Telemetry: yes
+Managed device support: enabled
+[2026-06-01T00:01:35.479Z] [INFO] Telemetry session 0a50b657-bf1e-4c44-a750-f3c7edeb4b76.
+[2026-06-01T00:01:35.479Z] [INFO] Initializing cache (v1).
+[2026-06-01T00:01:41.359Z] [INFO] Shutting down.
+[2026-06-01T00:01:41.359Z] [INFO] Stopping the task scheduler and canceling any outstanding work items...
+[2026-06-01T00:01:41.359Z] [INFO] Task scheduler has stopped, and all work has been canceled.
